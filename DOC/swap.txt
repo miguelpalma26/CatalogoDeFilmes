@@ -1,3 +1,8 @@
 --------------------------------------------------
 Está pronto...
 --------------------------------------------------
+- Criar o projeto com estruturação json (npm init)
+ - Criar um repositório público no GitHub
+ - Fazer comits utilizando os verbos corretos
+ -------------------------------------------------
+ 
