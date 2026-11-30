@@ -1,24 +1,20 @@
 {
-  "catalogodefilmes": [
-    {
-      "titulo": "Homem-Aranha: Um Novo Dia",
-      "ano": 2026,
-      "sinopse": "Após os eventos de Sem Volta Para Casa terem apagado sua identidade da memória de todos, Peter Parker recomeça sua vida em Nova York de forma totalmente anônima e isolada. Tentando equilibrar a rotina universitária com o combate ao crime urbano nas ruas da cidade, ele precisa enfrentar novas ameaças sem a antiga rede de apoio dos Vingadores ou de seus amigos mais próximos."
-    },
-    {
-      "titulo": "Eu sou o Rocky",
-      "ano": 2026,
-      "sinopse": "Baseado nos bastidores reais da criação de um dos maiores clássicos do cinema, o drama acompanha a jornada obstinada de um jovem e desconhecido Sylvester Stallone na década de 1970. Enfrentando a rejeição constante dos estúdios de Hollywood e dificuldades financeiras, ele escreve o roteiro de Rocky: Um Lutador e recusa ofertas milionárias para vendê-lo, impondo a condição inegociável de interpretar o protagonista."
-    },
-    {
-      "titulo": "A Odisseia",
-      "ano": 2026,
-      "sinopse": "Dirigido por Christopher Nolan, o épico adapta o poema clássico de Homero sobre a longa e perigosa jornada de retorno do rei Odisseu de Ítaca após o fim da Guerra de Troia. Ao longo de anos em alto-mar, ele e sua tripulação enfrentam criaturas mitológicas, a fúria dos deuses e tentações mortais, enquanto sua esposa Penélope e seu filho Telêmaco lutam para proteger o trono de pretendentes ambiciosos."
-    },
-    {
-      "titulo": "Duna: Parte Três",
-      "ano": 2026,
-      "sinopse": "Inspirado no livro Messias de Duna, o terceiro capítulo da saga dirigida por Denis Villeneuve acompanha Paul Atreides doze anos após ascender ao trono como Imperador do universo conhecido. Venerado como uma figura messiânica pelos Fremen, Paul enfrenta conspirações políticas internas, o peso de uma guerra santa devastadora travada em seu nome e visões trágicas sobre o futuro de sua linhagem e do planeta Arrakis."
-    }
-  ]
+  "name": "catalogodefilmes",
+  "version": "1.0.0",
+  "description": "Projeto com um catálogo de filmes de 2026, utilizando HTML semântico e CSS bem",
+  "homepage": "https://github.com/miguelpalma26/CatalogoDeFilmes#readme",
+  "bugs": {
+    "url": "https://github.com/miguelpalma26/CatalogoDeFilmes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miguelpalma26/CatalogoDeFilmes.git"
+  },
+  "license": "ISC",
+  "author": "Miguel Palma",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
 }
