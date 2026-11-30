@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Projeto com um catálogo de filmes de 2026, utilizando HTML semântico e CSS bem">
     <title>Catálogo de Filmes</title>
-    <link rel="stylesheet" href="./CSS/global.css">
+    <link rel="stylesheet" href="./src/CSS/global.css">
 </head>
+
 <body>
     <!-- Cabeçalho -->
     <header class="header">
@@ -16,24 +18,51 @@
     <!-- Conteúdo Principal -->
     <main>
         <table>
-            <tr>
-                <th class="table-cabecalho">Cartaz</th>
-                <th class="table-cabecalho">Título</th>
-                <th class="table-cabecalho">Trailer</th>
-                <th class="table-cabecalho">Autores</th>
-                <th class="table-cabecalho">Sinopse</th>
-                <th class="table-cabecalho">Data de Lançamento</th>
-                <th class="table-cabecalho">Narração</th>
-            </tr>
-            <tr>
-                <td><img class="img" src="src/img/cartaz_homem-aranha.jpg" alt="" height="auto" width="200px"></td>
-                <td>Homem-Aranha: Um Novo Dia (Spider-Man: Brand New Day)</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-            </tr>
+            <thead>
+                <tr>
+                    <th class="table-cabecalho">Cartaz</th>
+                    <th class="table-cabecalho">Título</th>
+                    <th class="table-cabecalho">Trailer</th>
+                    <th class="table-cabecalho">Autores</th>
+                    <th class="table-cabecalho">Sinopse</th>
+                    <th class="table-cabecalho">Data de Lançamento</th>
+                    <th class="table-cabecalho">Narração</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><img class="img" src="src/img/cartaz_homem-aranha.jpg" alt="" height="auto" width="200px"></td>
+                    <td>Homem-Aranha: Um Novo Dia (Spider-Man: Brand New Day)</td>
+                    <td><iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/bwt2-nyEP0A?si=WztJizyAV8mRkLMb"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                    <td>
+                        <ul>
+                            <li>
+                                Tom Holland
+                                Zendaya
+                                Jacob Batalon
+                                Jon Bernthal
+                                Mark Ruffalo
+                                Michael Mando
+                                Sadie Sink
+                                Florence Pugh
+                                Tramell Tillman
+                                Liza Colón-Zayas
+                                Marisa Tomei
+                            </li>
+                        </ul>
+                    </td>
+                    <td>Após os eventos de Sem Volta Para Casa terem apagado sua identidade da memória de todos, Peter
+                        Parker recomeça sua vida em Nova York de forma totalmente anônima e isolada. Tentando equilibrar
+                        a rotina universitária com o combate ao crime urbano nas ruas da cidade, ele precisa enfrentar
+                        novas ameaças sem a antiga rede de apoio dos Vingadores ou de seus amigos mais próximos.</td>
+                    <td>29/07/2026</td>
+                    <td><audio src="src/audio/narracao_homem-aranha.mp3" controls></audio></td>
+                </tr>
+            </tbody>
         </table>
     </main>
     <!-- Rodapé -->
@@ -41,4 +70,5 @@
 
     </footer>
 </body>
+
 </html>
