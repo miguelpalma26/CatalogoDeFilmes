@@ -1,2 +1,17 @@
 @import url(./design-system.css);
 @import url(./reset.css);
+
+.header {
+    text-align: center;
+    padding: 50px;
+}
+
+.title-text {
+    background-color: #131722;
+    color: #F8FAFC;
+}
+
+.subtitle-text {
+    background-color: #94A3B8;
+    color: #1E293B;
+}
