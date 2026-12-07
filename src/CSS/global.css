@@ -110,6 +110,7 @@
 
 .table-films td {
     border-bottom: 1px solid #263042;
+    background-color: transparent;
 }
 
 .table-films td:nth-child(2) {
@@ -137,4 +138,32 @@ td:nth-child(6) {
     list-style: none;
     padding: 0;
     margin: 0;
+    background-color: transparent;
+}
+
+.table-destaque-futuro caption {
+    background-color: #312E81;
+    color: #FFFFFF; /* Muda só a cor do título, herdando todo o resto */
+}
+
+.table-destaque-futuro thead th {
+    background-color: #EEF2FF;
+    color: #312E81;
+}
+
+.table-destaque-futuro tbody tr:nth-child(odd) td{
+    background-color: #FFFFFF;
+}
+
+.table-destaque-futuro tbody tr:nth-child(even) td{
+    background-color: #F8FAFC;
+}
+
+.table-destaque-futuro tbody tr:hover td{
+    background-color: #EEF2FF;
+}
+
+.table-destaque-futuro td:nth-child(6) {
+    color: #312E81;
+    font-weight: 700;
 }
