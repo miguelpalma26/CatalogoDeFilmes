@@ -20,6 +20,11 @@
     overflow: hidden;
 }
 
+.principal-content {
+    width: min(95%, 1200px);
+    margin: 0 auto 50px auto;
+}
+
 .main-title {
     background-color: #161B26;
     color: #F8FAFC;
@@ -39,13 +44,87 @@
 .table-films {
     width: 100%;
     border-collapse: collapse;
+    background-color: #11151E;
 }
 
 .table-films caption {
     padding: 16px;
+    font-size: 1.35rem;
+    font-weight: bold;
+    background-color: #161B26;
+    color: #F8FAFC;
+}
+
+.table-films th,
+.table-films td {
+    padding: 10px 8px;
+    border: 1px solid #151A24;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table-films img {
+    width: 100px;
+    height: auto;
+    border-radius: 6px;
+}
+
+.table-films iframe {
+    width: 240px;
+    height: 135px;
+    border-radius: 6px;
+}
+
+.table-films audio {
+    width: 160px;
+    height: 35px;
 }
 
 .table-films thead th {
     background-color: #1E293B;
     color: #F8FAFC;
+    font-weight: bold;
+}
+
+.table-films tbody tr:nth-child(odd) {
+    background-color: #11151E;
+}
+
+.table-films tbody tr:nth-child(even) {
+    background-color: #151A24;
+}
+
+.table-films tbody tr:hover {
+    background-color: #1C2333;
+}
+
+.table-films td {
+    border-bottom: 1px solid #263042;
+}
+
+.table-films td:nth-child(2) {
+    /* Título do Filme */
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.table-films td:nth-child(4),
+/* Autores */
+td:nth-child(6) {
+    /* Data de Lançamento */
+    color: #94A3B8;
+}
+
+.table-films td:nth-child(5) {
+    /* Sinopse */
+    color: #CBD5E1;
+    min-width: 220px;
+    text-align: justify;
+    line-height: 1.4;
+}
+
+.table-films ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
