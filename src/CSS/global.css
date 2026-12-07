@@ -9,9 +9,43 @@
 .title-text {
     background-color: #131722;
     color: #F8FAFC;
+    border-radius: 10px;
+    overflow: hidden;
 }
 
 .subtitle-text {
     background-color: #94A3B8;
     color: #1E293B;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.main-title {
+    background-color: #161B26;
+    color: #F8FAFC;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.main-subtitle {
+    background-color: #94A3B8;
+    color: #1E293B;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.table-films {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-films caption {
+    padding: 16px;
+}
+
+.table-films thead th {
+    background-color: #1E293B;
+    color: #F8FAFC;
 }
