@@ -1,20 +1,26 @@
 {
   "name": "catalogodefilmes",
   "version": "1.0.0",
-  "description": "Projeto com um catálogo de filmes de 2026, utilizando HTML semântico e CSS bem",
-  "homepage": "https://github.com/miguelpalma26/CatalogoDeFilmes#readme",
-  "bugs": {
-    "url": "https://github.com/miguelpalma26/CatalogoDeFilmes/issues"
+  "description": "Projeto web com um catálogo de filmes de 2026, desenvolvido com HTML5 semântico e CSS3.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "npx live-server src"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/miguelpalma26/CatalogoDeFilmes.git"
   },
-  "license": "ISC",
+  "keywords": [
+    "html5",
+    "css3",
+    "catalogo-de-filmes",
+    "frontend",
+    "web-design"
+  ],
   "author": "Miguel Palma",
-  "type": "commonjs",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  }
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/miguelpalma26/CatalogoDeFilmes/issues"
+  },
+  "homepage": "https://github.com/miguelpalma26/CatalogoDeFilmes#readme"
 }
