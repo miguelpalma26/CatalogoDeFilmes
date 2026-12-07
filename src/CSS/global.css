@@ -49,6 +49,7 @@
 
 .table-films {
     width: 100%;
+    margin-bottom: 50px;
     border-collapse: collapse;
     background-color: #11151E;
     border-collapse: separate;
@@ -74,9 +75,20 @@
 }
 
 .table-films img {
-    width: 100px;
+    width: 155px;
     height: auto;
-    border-radius: 6px;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+    /* Sombra para destacar do fundo */
+    transition: transform 0.3s ease;
+    /* Deixa a animação suave */
+    display: block;
+    margin: 0 auto;
+}
+
+/* Efeito sutil de zoom ao passar o mouse em cima do pôster */
+.table-films img:hover {
+    transform: scale(1.06);
 }
 
 .table-films iframe {
@@ -143,7 +155,8 @@ td:nth-child(6) {
 
 .table-destaque-futuro caption {
     background-color: #312E81;
-    color: #FFFFFF; /* Muda só a cor do título, herdando todo o resto */
+    color: #FFFFFF;
+    /* Muda só a cor do título, herdando todo o resto */
 }
 
 .table-destaque-futuro thead th {
@@ -151,19 +164,41 @@ td:nth-child(6) {
     color: #312E81;
 }
 
-.table-destaque-futuro tbody tr:nth-child(odd) td{
+.table-destaque-futuro tbody tr:nth-child(odd) td {
     background-color: #FFFFFF;
 }
 
-.table-destaque-futuro tbody tr:nth-child(even) td{
+.table-destaque-futuro tbody tr:nth-child(even) td {
     background-color: #F8FAFC;
 }
 
-.table-destaque-futuro tbody tr:hover td{
+.table-destaque-futuro tbody tr:hover td {
     background-color: #EEF2FF;
 }
 
 .table-destaque-futuro td:nth-child(6) {
     color: #312E81;
     font-weight: 700;
+}
+
+/* 1. Muda a cor das linhas divisórias internas (antes estavam escuras) */
+.table-destaque-futuro th,
+.table-destaque-futuro td {
+    border: 1px solid #C7D2FE;
+}
+
+/* 2. Muda a cor do Título do filme (coluna 2) de branco para escuro */
+.table-destaque-futuro td:nth-child(2) {
+    color: #0F172A;
+    font-weight: bold;
+}
+
+/* 3. Muda a cor dos Autores (coluna 4) para um cinza mais legível no fundo branco */
+.table-destaque-futuro td:nth-child(4) {
+    color: #475569;
+}
+
+/* 4. Muda a cor da Sinopse (coluna 5) para escuro */
+.table-destaque-futuro td:nth-child(5) {
+    color: #334155;
 }
